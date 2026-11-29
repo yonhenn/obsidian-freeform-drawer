@@ -1,0 +1,24 @@
+{
+  "name": "obsidian-freeform-drawer",
+  "version": "1.0.0",
+  "description": "Apple Freeform-style spatial drawer board & live backlink visualizer for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "check": "node --check main.js"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "freeform",
+    "zettelkasten",
+    "knowledge-graph",
+    "spatial-canvas",
+    "pkm"
+  ],
+  "author": "yonhenn",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yonhenn/obsidian-freeform-drawer.git"
+  }
+}

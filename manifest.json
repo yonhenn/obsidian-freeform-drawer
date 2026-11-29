@@ -1,0 +1,10 @@
+{
+	"id": "freeform-drawer-board",
+	"name": "Freeform Drawer Board",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Apple Freeform-style spatial drawer board for Obsidian with collapsible topic drawers, live animated cross-drawer Bezier backlink cables, Retina-sharp CSS zoom, global instant search, and built-in HTML file preview.",
+	"author": "yonhenn",
+	"authorUrl": "https://github.com/yonhenn",
+	"isDesktopOnly": false
+}
